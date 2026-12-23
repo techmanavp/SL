@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&labelColor=0B1B3A&logo=jupyter&logoColor=white">
 <img src="https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge&labelColor=0B1B3A">
 
-**[📓 Notebook](notebooks/House_Price_Prediction.ipynb)** • **[📄 Final Report](reports/Final_Report.pdf)** • **[📚 Theory](reports/Theory_Concepts.pdf)**
+**[📓 Notebook](notebooks/House_Price_Prediction.ipynb)** • **[📚 Theory](reports/Theory_Concepts.pdf)**
 
 </div>
 
